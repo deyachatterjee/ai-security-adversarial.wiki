@@ -1,6 +1,7 @@
 * tensorflow/cleverhans
 * bethgelab/foolbox
 * IBM/adversarial-examples-toolbox
+* baidu/AdvBox
 
 1. Evasion attacks (What are they?) include DeepFool (Moosavi-Dezfooli et al., 2015)
 Fast gradient method (Goodfellow et al., 2014)
@@ -29,5 +30,10 @@ Thermometer encoding (Buckman et al., 2018)
 Total variance minimization (Guo et al., 2018)
 JPEG compression (Dziugaite et al., 2016)
 PixelDefend (Song et al., 2017)
+
+### Recent (popularity)
+There's three related adversarial learning challenges in NIPS 2017. The first two focus on successfully generating adversarial images. The non-targeted challenge focuses on tricking the classifier with any other class, while the targeted challenge focuses on tricking the classifier into thinking the image is a specific target class. The third defense challenge focuses on training classifiers that are robust against adversarial attacks.
+
+The defense challenge is scored based on how well the classifiers work in the face of adversarial attacks from the first two challenges, and the first two challenges are scored based on how well the adversarial attacks trick the classifiers in the third challenge.
 
 
